@@ -1,0 +1,21 @@
+{
+    "name": "modules/users",
+    "description": "وحدة المستخدمين لتطبيق Modular Monolith",
+    "type": "library",
+    "version": "1.0",
+    "license": "proprietary",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "App\\Modules\\Users\\": ""
+        }
+    },
+    "minimum-stability": "stable",
+    "extra": {
+        "laravel": {
+            "providers": [
+                "App\\Modules\\Users\\Providers\\UsersServiceProvider"
+            ]
+        }
+    }
+}
